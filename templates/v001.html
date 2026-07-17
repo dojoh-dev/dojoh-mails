@@ -1,0 +1,366 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Template v001</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:slnt,CRSV,ELSH,ELXP@-8..0,0..1,0..100,0..100&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Trocchi&display=swap" rel="stylesheet">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Public Sans", system-ui, sans-serif;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+      }
+
+      body {
+        background-color: #000000;
+      }
+
+      #root {
+        width: 100%;
+        min-height: 100%;
+        background-color: #000000;
+        color: #c1c1c1;
+      }
+
+      img {
+        display: block;
+        border: 0;
+        outline: none;
+        text-decoration: none;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 600px;
+      }
+
+      .banner {
+        width: 100%;
+        max-width: 600px;
+        height: 250px;
+        border-radius: 18px;
+        background-image: url(https://raw.githubusercontent.com/dojoh-dev/dojoh-mails/def8437324efa698c095d34233aa8b6cc2c6319c/assets/banner.png);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      .heading {
+        font-weight: 100;
+        text-transform: uppercase;
+        padding-top: 16px;
+        color: #e5e5e5;
+      }
+
+      .trocchi-font {
+        font-family: "Trocchi", serif;
+        font-style: normal;
+      }
+
+      .bit8-font {
+				font-family: "Bitcount Single", "Courier New", monospace;
+        text-transform: uppercase;
+        font-weight: 400;
+      }
+
+      .public-sans-font {
+				font-family: "Public Sans", Arial, Helvetica, sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      .separator-x,
+      .wider-separator-x {
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+      }
+
+      .separator-x {
+        margin-top: 16px;
+        margin-bottom: 16px;
+      }
+
+      .wider-separator-x {
+        margin-top: 48px;
+        margin-bottom: 48px;
+      }
+
+      .title {
+        margin: 0 0 24px;
+        font-size: 28px;
+      }
+
+      .subtitle {
+        margin: 32px 0 16px;
+        font-size: 20px;
+      }
+
+      .text {
+        margin: 0 0 16px;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .steps {
+        margin: 0 0 24px 20px;
+        padding: 0;
+        line-height: 1.8;
+      }
+
+      .cta {
+        margin-top: 32px;
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      .footer {
+        margin-top: 32px;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .link {
+        color: #9955ff;
+        text-decoration: none;
+      }
+
+      .link:hover {
+        text-decoration: underline;
+      }
+
+      .bold {
+        font-weight: 700;
+      }
+
+      .dojoh-logo {
+        margin-top: 20px;
+        margin-bottom: 6px;
+      }
+
+      .content-cell {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      .footer-text {
+        font-size: 12px;
+        line-height: 1.5;
+        color: #888888;
+        width: 100%;
+        max-width: 600px;
+        margin-top: 16px;
+        margin-bottom: 8px;
+      }
+
+      .footer-link {
+        font-size: 12px;
+        line-height: 1.5;
+        color: #9955ff;
+      }
+
+      @media only screen and (max-width: 600px) {
+        #root,
+        .container,
+        .separator-x,
+        .wider-separator-x,
+        .dojoh-logo,
+        .footer-text,
+        .footer-link {
+          width: 100%;
+        }
+
+        .content-cell {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root">
+      <table
+        role="presentation"
+        width="100%"
+        cellspacing="0"
+        cellpadding="0"
+        border="0"
+        style="background-color: #000000;"
+      >
+        <tr>
+          <td align="center" valign="top" style="padding: 20px 12px 32px;">
+            <table
+              role="presentation"
+              width="100%"
+              cellspacing="0"
+              cellpadding="0"
+              border="0"
+              class="container"
+              align="center"
+              style="max-width: 600px;"
+            >
+              <tr>
+                <td>
+                  <div class="banner"></div>
+                </td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <h1 class="heading bit8-font">You're Invited: Dojoh.dev First Private Beta Event</h1>
+                </td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <img
+                    class="separator-x"
+                    src="https://www.dojoh.dev/vectors/curlyline.svg"
+                    alt=""
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td align="left" class="paragraph public-sans-font content-cell">
+                  <p class="text">Hi player!</p>
+                  <p class="text">
+                    You've been invited to the very first private beta of
+                    <span class="bold">Dojoh.dev</span>, a real-time
+                    <span class="bold">1v1 competitive coding platform</span>
+                    where developers battle by solving programming challenges.
+                  </p>
+                  <p class="text">
+                    <span class="bold">This Saturday, July 18 at 20:00 (GMT-3)</span>, we'll be
+                    running our first multiplayer test with a small group of
+                    <span class="bold">10 invited developers</span>. You'll be
+                    among the first to experience Dojoh.dev, compete in real-time,
+                    and help us test the platform under real conditions.
+                  </p>
+                  <h2 class="subtitle">Before Saturday</h2>
+                  <ol class="steps">
+                    <li>
+                      Join our Discord server:
+                      <a class="link" href="https://discord.gg/f5w2tf2N3Q">
+                        https://discord.gg/f5w2tf2N3Q
+                      </a>
+                    </li>
+                    <li>
+                      Check the <span class="bold">#announcements</span> channel.
+                    </li>
+                    <li>Follow the instructions to access the platform.</li>
+                  </ol>
+                  <p class="text">
+                    Your feedback during this first beta will help shape the
+                    future of Dojoh.dev.
+                  </p>
+                  <p class="cta">Are you ready to play?</p>
+                  <p class="footer">
+                    See you in the arena,<br />
+                    -<span class="bold"> The Dojoh.dev Team</span>
+                  </p>
+                </td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <img
+                    class="wider-separator-x"
+                    src="https://www.dojoh.dev/vectors/curlyline.svg"
+                    alt=""
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <table
+                    role="presentation"
+                    width="100%"
+                    cellspacing="0"
+                    cellpadding="0"
+                    border="0"
+                    style="max-width: 600px;"
+                  >
+                    <tr>
+                      <td align="center">
+                        <a class="social-media" href="https://github.com/dojoh-dev">
+                          <img
+                            src="https://raw.githubusercontent.com/dojoh-dev/dojoh-mails/def8437324efa698c095d34233aa8b6cc2c6319c/assets/github.svg"
+                            alt="GitHub"
+                          />
+                        </a>
+                      </td>
+                      <td align="center">
+                        <a class="social-media" href="https://www.patreon.com/cw/dojoh_dev">
+                          <img
+                            src="https://raw.githubusercontent.com/dojoh-dev/dojoh-mails/def8437324efa698c095d34233aa8b6cc2c6319c/assets/patreon.svg"
+                            alt="Patreon"
+                          />
+                        </a>
+                      </td>
+                      <td align="center">
+                        <a class="social-media" href="https://www.instagram.com/dojoh.dev/">
+                          <img
+                            src="https://raw.githubusercontent.com/dojoh-dev/dojoh-mails/def8437324efa698c095d34233aa8b6cc2c6319c/assets/instagram.svg"
+                            alt="Instagram"
+                          />
+                        </a>
+                      </td>
+                      <td align="center">
+                        <a class="social-media" href="https://www.youtube.com/@dojoh_dev">
+                          <img
+                            src="https://raw.githubusercontent.com/dojoh-dev/dojoh-mails/def8437324efa698c095d34233aa8b6cc2c6319c/assets/youtube.svg"
+                            alt="YouTube"
+                          />
+                        </a>
+                      </td>
+                      <td align="center">
+                        <a class="social-media" href="https://www.linkedin.com/company/dojoh-dev">
+                          <img
+                            src="https://raw.githubusercontent.com/dojoh-dev/dojoh-mails/def8437324efa698c095d34233aa8b6cc2c6319c/assets/linkedin.svg"
+                            alt="LinkedIn"
+                          />
+                        </a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <img
+                    class="dojoh-logo"
+                    src="https://raw.githubusercontent.com/dojoh-dev/dojoh-mails/def8437324efa698c095d34233aa8b6cc2c6319c/assets/imagotype.png"
+                    alt="Dojoh.dev"
+                    width="150"
+                    height="auto"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td align="center" class="footer public-sans-font">
+                  <p class="footer-text">
+                    © 2026 Dojoh.dev. All rights reserved. Dojoh.dev and its respective logos are trademarks of Dojoh.dev. All other trademarks are the property of their respective owners.
+                  </p>
+                  <p class="footer-text">
+                    Dojoh.dev is a remote-first team based in Argentina. If you no longer wish to receive these emails,
+                  </p>
+                  <a class="footer-link" href="#">Click here to unsubscribe</a>.
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

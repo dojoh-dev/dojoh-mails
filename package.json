@@ -1,0 +1,12 @@
+{
+	"name": "dojoh-mails",
+	"version": "0.0.0",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"send": "node --env-file=.env sender.mjs"
+	},
+	"dependencies": {
+		"nodemailer": "^9.0.3"
+	}
+}
